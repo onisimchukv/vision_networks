@@ -14,7 +14,7 @@ Pillow==4.0.0
 prompt-toolkit==1.0.9
 protobuf==3.1.0.post1
 ptyprocess==0.5.1
-Pygments==2.2.0
+Pygments==2.20.0
 pyparsing==2.1.10
 python-dateutil==2.6.0
 pytz==2016.10
